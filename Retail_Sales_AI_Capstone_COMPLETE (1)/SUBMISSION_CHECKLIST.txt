@@ -1,0 +1,13 @@
+CAPSTONE SUBMISSION CHECKLIST
+
+[OK] README with execution steps
+[OK] Raw and cleaned sample data
+[OK] Cleaning and validation code
+[OK] EDA and charts
+[OK] Feature engineering
+[OK] Reusable ML preprocessing pipeline
+[OK] Exported model
+[OK] Experiment metrics
+[OK] Streamlit dashboard
+[OK] Analysis notebook
+[OK] Capstone report
